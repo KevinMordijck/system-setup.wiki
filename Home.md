@@ -3,12 +3,13 @@ This is my Gnu/Linux system setup page in progress..
 | | Installed software |
 |---|---|
 | **OS**| Parabola GNU/Linux|
+| **Display Server**| [X.Org](https://www.x.org/wiki/)|
+| **Window Manager**| [awesome] (https://github.com/KevinMordijck/system-setup/wiki/WM)|
 | **Shell**| [ZSH](https://github.com/KevinMordijck/system-setup/wiki/Shell)|
-| **Window Manager**| awesome|
-| **Email client**  | Thunderbird(icedove) (To be evaluated)|
-| **Web browser**   | Icecat - iceweasel - firefox (To be evaluated)|
-| **Music player**  | Banshee (To be evaluated)|
-| **Text editor**   | Vi(M), gedit (To be evaluated)|
+| **Email Client**  | Thunderbird(icedove) (To be evaluated)|
+| **Web Browser**   | Icecat - iceweasel - firefox (To be evaluated)|
+| **Music Player**  | Banshee (To be evaluated)|
+| **Text Editor**   | Vi(M), gedit (To be evaluated)|
 
 Others: (All To be evaluated)
 * **Torrents**: Transmission
