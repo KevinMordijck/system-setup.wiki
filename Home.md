@@ -24,4 +24,4 @@ Installing the system
 ```chsh -s /bin/zsh```
 vi /etc/profile <-- `ZDOTDIR=$HOME/.zsh/`
 [TODO](https://wiki.archlinux.org/index.php/Command-line_shell#Changing_your_default_shell)
-[TODO](https://wiki.parabola.nu/List_of_Applications/Internet)
+[TODO](https://wiki.parabola.nu/List_of_Applications)
