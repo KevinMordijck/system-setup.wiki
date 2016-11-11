@@ -1,11 +1,11 @@
 This is my Gnu/Linux system setup page in progress..
 Installed software:
 
-* OS: Parabola
+* OS: Linux parabola 4.8.4-gnu-1
 * Shell: ZSH
 * Window Manager: awesome
 * Email client: Thunderbird (To be evaluated)
-* Web browser: Firefox (To be evaluated)
+* Web browser: Icecat (To be evaluated)
 * Music player: Banshee (To be evaluated)
 * Text editor: Vi(M), gedit (To be evaluated)
 
@@ -17,3 +17,7 @@ Others: (All To be evaluated)
 * VM manager: Oracle VM VirtualBox
 * Video player: VLC
 * Image editor: Gimp
+
+Installing the system
+`sudo pacman -S awesome zsh thunderbird banshee vim gedit icedove`
+`chsh -s /bin/zsh` https://wiki.archlinux.org/index.php/Command-line_shell#Changing_your_default_shell
