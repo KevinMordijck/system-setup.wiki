@@ -1,8 +1,8 @@
 This is my Gnu/Linux system setup page in progress..
 Installed software:
 
-* OS: Linux parabola 4.8.4-gnu-1
-* Shell: ZSH
+* OS: Parabola GNU/Linux
+* Shell: [ZSH](http://zsh.sourceforge.net/)
 * Window Manager: awesome
 * Email client: Thunderbird(icedove) (To be evaluated)
 * Web browser: Icecat - iceweasel - firefox (To be evaluated)
