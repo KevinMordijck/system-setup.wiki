@@ -1,4 +1,6 @@
-# ZSH http://zsh.sourceforge.net/
+# **[ZSH](http://zsh.sourceforge.net/)**
+
+[Documentation](https://wiki.parabola.nu/Zsh)
 
 ```chsh -s /bin/zsh```
 
