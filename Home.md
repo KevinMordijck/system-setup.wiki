@@ -4,7 +4,7 @@ Installed software:
 * OS: Linux parabola 4.8.4-gnu-1
 * Shell: ZSH
 * Window Manager: awesome
-* Email client: Thunderbird (To be evaluated)
+* Email client: Thunderbird(icedove) (To be evaluated)
 * Web browser: Icecat (To be evaluated)
 * Music player: Banshee (To be evaluated)
 * Text editor: Vi(M), gedit (To be evaluated)
