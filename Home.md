@@ -5,7 +5,7 @@ This is my Gnu/Linux system setup page in progress..
 | **OS**| Parabola GNU/Linux|
 | **Display Server**| [X.Org](https://www.x.org/wiki/)|
 | **Window Manager**| [awesome] (https://github.com/KevinMordijck/system-setup/wiki/WM)|
-| **Shell**| [ZSH](https://github.com/KevinMordijck/system-setup/wiki/Shell)|
+| **Shell**| [ZSH](https://github.com/KevinMordijck/system-setup/wiki/Shell), [JSH](https://github.com/jovanbulck/jsh)|
 | **Email Client**  | Thunderbird(icedove) (To be evaluated)|
 | **Web Browser**   | Icecat - iceweasel - firefox (To be evaluated)|
 | **Music Player**  | Banshee (To be evaluated)|
