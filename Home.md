@@ -10,7 +10,7 @@ Installed software:
 * Text editor: Vi(M), gedit (To be evaluated)
 
 Others: (All To be evaluated)
-* Torrents: Transmittion
+* Torrents: Transmission
 * Latex: Texmaker
 * Java editor: Eclipse
 * Key pass: KeepassX
@@ -20,6 +20,8 @@ Others: (All To be evaluated)
 
 Installing the system
 ```sudo pacman -S awesome zsh thunderbird banshee vim gedit icedove```
+```sudo pacman -S gimp vlc keepassx texmaker eclipse-java transmission-gtk```
 ```chsh -s /bin/zsh```
 vi /etc/profile <-- `ZDOTDIR=$HOME/.zsh/`
 [TODO](https://wiki.archlinux.org/index.php/Command-line_shell#Changing_your_default_shell)
+[TODO](https://wiki.parabola.nu/List_of_Applications/)
