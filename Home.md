@@ -20,6 +20,7 @@ Others: (All To be evaluated)
 
 Installing the system
 ```sudo pacman -S awesome zsh banshee vim gedit icedove```
+
 ```sudo pacman -S gimp vlc keepassx texmaker eclipse-java transmission-gtk```
 ```chsh -s /bin/zsh```
 vi /etc/profile <-- `ZDOTDIR=$HOME/.zsh/`
