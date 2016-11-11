@@ -1,13 +1,14 @@
 This is my Gnu/Linux system setup page in progress..
-Installed software:
-| **OS**| Parabola GNU/Linux|
 
-* **Shell**: [ZSH](https://github.com/KevinMordijck/system-setup/wiki/Shell)
-* **Window Manager**: awesome
-* **Email client**: Thunderbird(icedove) (To be evaluated)
-* **Web browser**: Icecat - iceweasel - firefox (To be evaluated)
-* **Music player**: Banshee (To be evaluated)
-* **Text editor**: Vi(M), gedit (To be evaluated)
+| | Installed software |
+|---|---|
+| **OS**| Parabola GNU/Linux|
+| **Shell**| [ZSH](https://github.com/KevinMordijck/system-setup/wiki/Shell)|
+| **Window Manager**| awesome|
+| **Email client**  | Thunderbird(icedove) (To be evaluated)|
+| **Web browser**   | Icecat - iceweasel - firefox (To be evaluated)|
+| **Music player**  | Banshee (To be evaluated)|
+| **Text editor**   | Vi(M), gedit (To be evaluated)|
 
 Others: (All To be evaluated)
 * **Torrents**: Transmission
