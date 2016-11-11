@@ -19,6 +19,7 @@ Others: (All To be evaluated)
 * Image editor: Gimp
 
 Installing the system
-`sudo pacman -S awesome zsh thunderbird banshee vim gedit icedove`
-`chsh -s /bin/zsh` 
+```sudo pacman -S awesome zsh thunderbird banshee vim gedit icedove```
+```chsh -s /bin/zsh```
+vi /etc/profile <-- `ZDOTDIR=$HOME/.zsh/`
 [TODO](https://wiki.archlinux.org/index.php/Command-line_shell#Changing_your_default_shell)
