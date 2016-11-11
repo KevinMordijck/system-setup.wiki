@@ -20,4 +20,5 @@ Others: (All To be evaluated)
 
 Installing the system
 `sudo pacman -S awesome zsh thunderbird banshee vim gedit icedove`
-`chsh -s /bin/zsh` https://wiki.archlinux.org/index.php/Command-line_shell#Changing_your_default_shell
+`chsh -s /bin/zsh` 
+[TODO](https://wiki.archlinux.org/index.php/Command-line_shell#Changing_your_default_shell)
