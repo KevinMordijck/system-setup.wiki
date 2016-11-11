@@ -2,7 +2,7 @@ This is my Gnu/Linux system setup page in progress..
 Installed software:
 
 * **OS**: Parabola GNU/Linux
-* **Shell**: [ZSH]((https://github.com/KevinMordijck/system-setup/wiki/Shell))
+* **Shell**: [ZSH](https://github.com/KevinMordijck/system-setup/wiki/Shell)
 * **Window Manager**: awesome
 * **Email client**: Thunderbird(icedove) (To be evaluated)
 * **Web browser**: Icecat - iceweasel - firefox (To be evaluated)
