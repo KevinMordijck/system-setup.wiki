@@ -1,6 +1,6 @@
 This is my Gnu/Linux system setup page in progress..
 
-| | Installed software |
+| | Installed Software |
 |---|---|
 | **OS**| Parabola GNU/Linux|
 | **Display Server**| [X.Org](https://www.x.org/wiki/)|
