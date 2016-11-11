@@ -5,7 +5,7 @@ Installed software:
 * Shell: ZSH
 * Window Manager: awesome
 * Email client: Thunderbird(icedove) (To be evaluated)
-* Web browser: Icecat (To be evaluated)
+* Web browser: Icecat - iceweasel - firefox (To be evaluated)
 * Music player: Banshee (To be evaluated)
 * Text editor: Vi(M), gedit (To be evaluated)
 
@@ -19,7 +19,7 @@ Others: (All To be evaluated)
 * Image editor: Gimp
 
 Installing the system
-```sudo pacman -S awesome zsh banshee vim gedit icedove```
+```sudo pacman -S awesome zsh banshee vim gedit icedove iceweasel```
 
 ```sudo pacman -S gimp vlc keepassx texmaker eclipse-java transmission-gtk```
 
