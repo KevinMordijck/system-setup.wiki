@@ -1,1 +1,1 @@
-|[Home](https://github.com/KevinMordijck/system-setup/wiki)|[Shells](https://github.com/KevinMordijck/system-setup/wiki/shells)|
+|[Home](https://github.com/KevinMordijck/system-setup/wiki)|[Shells](https://github.com/KevinMordijck/system-setup/wiki/shell)|
