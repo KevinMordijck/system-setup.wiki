@@ -22,6 +22,7 @@ Installing the system
 ```sudo pacman -S awesome zsh banshee vim gedit icedove```
 
 ```sudo pacman -S gimp vlc keepassx texmaker eclipse-java transmission-gtk```
+
 ```chsh -s /bin/zsh```
 vi /etc/profile <-- `ZDOTDIR=$HOME/.zsh/`
 [TODO](https://wiki.archlinux.org/index.php/Command-line_shell#Changing_your_default_shell)
