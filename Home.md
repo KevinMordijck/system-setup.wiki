@@ -2,7 +2,7 @@ This is my Gnu/Linux system setup page in progress..
 
 | | Installed Software |
 |---|---|
-| **OS**| Parabola GNU/Linux|
+| **OS**| Parabola GNU/Linux, Fedora 24|
 | **Display Server**| [X.Org](https://www.x.org/wiki/)|
 | **Window Manager**| [awesome] (https://github.com/KevinMordijck/system-setup/wiki/WM)|
 | **Shell**| [ZSH](https://github.com/KevinMordijck/system-setup/wiki/Shell), [JSH](https://github.com/jovanbulck/jsh)|
