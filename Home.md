@@ -25,7 +25,7 @@ Installing the system
 
 ```sudo pacman -S awesome zsh banshee vim gedit icedove iceweasel```
 
-```sudo pacman -S gimp vlc keepassx texmaker eclipse-java transmission-gtk```
+```sudo pacman -S gimp vlc keepassx texmaker eclipse-java transmission-gtk git```
 
 
 [TODO](https://wiki.parabola.nu/List_of_Applications)
