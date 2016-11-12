@@ -19,7 +19,7 @@ Others: (All To be evaluated)
 * **VM manager**: Oracle VM VirtualBox
 * **Video player**: VLC
 * **Image editor**: Gimp
-
+* **Version Control**: git
 Installing the system
 ```sudo pacman -S awesome zsh banshee vim gedit icedove iceweasel```
 
