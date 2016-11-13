@@ -21,6 +21,7 @@ Others: (All To be evaluated)
 * **Video player**: VLC
 * **Image editor**: Gimp
 * **Version Control**: git
+* **PDF viewer**: evince
 
 Installing the system
 
