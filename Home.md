@@ -23,6 +23,8 @@ Others: (All To be evaluated)
 * **Version Control**: git
 * **PDF viewer**: evince
 
+xdg-open, mimeopen
+
 Installing the system
 
 ```sudo pacman -S awesome zsh banshee vim gedit icedove iceweasel```
