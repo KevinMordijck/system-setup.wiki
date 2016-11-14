@@ -23,7 +23,7 @@ Others: (All To be evaluated)
 * **Version Control**: git
 * **PDF viewer**: evince
 
-xdg-open, mimeopen
+xdg-open, mimeopen , file-roller (archive manager)
 
 Installing the system
 
