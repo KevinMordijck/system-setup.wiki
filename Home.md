@@ -22,6 +22,7 @@ Others: (All To be evaluated)
 * **Image editor**: Gimp
 * **Version Control**: git
 * **PDF viewer**: evince
+* **Image viewer**: ...
 
 xdg-open, mimeopen , file-roller (archive manager)
 
