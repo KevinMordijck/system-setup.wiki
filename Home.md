@@ -7,22 +7,23 @@ This is my Gnu/Linux system setup page in progress..
 | **Window Manager**| [awesome] (https://github.com/KevinMordijck/system-setup/wiki/WM)|
 | **Terminal Emulator**|Xfce|
 | **Shell**| [ZSH](https://github.com/KevinMordijck/system-setup/wiki/Shell), [JSH](https://github.com/jovanbulck/jsh)|
-| **Email Client**  | Thunderbird(icedove) (To be evaluated)|
-| **Web Browser**   | Icecat - iceweasel - firefox (To be evaluated)|
-| **Music Player**  | Banshee (To be evaluated)|
-| **Text Editor**   | Vi(M), gedit (To be evaluated)|
 
-Others: (All To be evaluated)
-* **Torrents**: Transmission
-* **Latex**: Texmaker
-* **Java editor**: Eclipse
-* **Key pass**: KeepassX
-* **VM manager**: Oracle VM VirtualBox
-* **Video player**: VLC
-* **Image editor**: Gimp
-* **Version Control**: git
-* **PDF viewer**: evince
-* **Image viewer**: ...
+| | with GUI | with CLI|
+|----|----|----|
+| **Email Client**  |Thunderbird(icedove)|TODO|
+| **Web Browser**   | Icecat - iceweasel - firefox (To be evaluated)|TODO|
+| **Music Player**  | Banshee | TODO|
+| **Text Editor**   | Gedit | Vim |
+| **Torrents**      | Transmission||
+| **Latex**         | Texmaker| Vim|
+| **Java editor**   | Eclipse||
+| **Password manager**| KeepassX| kpcli|
+| **VM manager**    |  Oracle VM VirtualBox||
+| **Video player**  | VLC||
+| **Image editor**  | Gimp||
+| **Version Control**| gitk |git|
+| **PDF viewer**    | evince||
+| **Image viewer**  | ... ||
 
 xdg-open, mimeopen , file-roller (archive manager)
 
