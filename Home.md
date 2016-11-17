@@ -14,12 +14,12 @@ This is my Gnu/Linux system setup page in progress..
 | **Web Browser**   | Icecat - iceweasel - firefox (To be evaluated)|TODO|
 | **Music Player**  | Banshee | TODO|
 | **Text Editor**   | Gedit | Vim |
-| **Torrents**      | Transmission||
+| **Torrents**      | Transmission|TODO|
 | **Latex**         | Texmaker| Vim|
-| **Java editor**   | Eclipse||
-| **Password manager**| KeepassX| kpcli|
+| **Java editor**   | Eclipse | Vim |
+| **Password manager**| KeepassX| kpcli |
 | **VM manager**    |  Oracle VM VirtualBox||
-| **Video player**  | VLC||
+| **Video player**  | VLC| |
 | **Image editor**  | Gimp||
 | **Version Control**| gitk |git|
 | **PDF viewer**    | evince||
