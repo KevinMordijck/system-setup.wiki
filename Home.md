@@ -17,7 +17,7 @@ This is my Gnu/Linux system setup page in progress..
 | **Torrents**      | Transmission|TODO|
 | **Latex**         | Texmaker| Vim|
 | **Java editor**   | Eclipse | Vim |
-| **Password manager**| KeepassX| kpcli |
+| **Password manager**|  | pass |
 | **VM manager**    |  Oracle VM VirtualBox||
 | **Video player**  | VLC| |
 | **Image editor**  | Gimp||
@@ -31,7 +31,7 @@ Installing the system
 
 ```sudo pacman -S awesome zsh banshee vim gedit icedove iceweasel```
 
-```sudo pacman -S gimp vlc keepassx texmaker eclipse-java transmission-gtk git```
+```sudo pacman -S gimp vlc pass texmaker eclipse-java transmission-gtk git```
 
 
 [TODO](https://wiki.parabola.nu/List_of_Applications)
