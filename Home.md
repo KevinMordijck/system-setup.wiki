@@ -25,7 +25,7 @@ This is my Gnu/Linux system setup page in progress..
 | **PDF viewer**    | evince||
 | **Image viewer**  | ... ||
 
-xdg-open, mimeopen , file-roller (archive manager)
+xdg-open, mimeopen , file-roller (archive manager), gpg2
 
 Installing the system
 
